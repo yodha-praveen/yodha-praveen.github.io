@@ -4,19 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Beeraka Yodha Praveen — Portfolio</title>
-<meta name="description" content="Portfolio of an aspiring AI/ML Engineer — Specializing in predictive modeling and MLOps.">
+<meta name="description" content="Portfolio of Beeraka Yodha Praveen — AI/ML Engineer specializing in Deep Learning, Computer Vision, LLM systems, and MLOps.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-
-/* ===================================================================
-   1. EDIT YOUR CONTENT — scroll down to the <script> tag at the very
-      bottom of this file and edit the CONFIG object. Everything on
-      this page (name, bio, skills, projects, timeline, links) is
-      generated from that one object. You never need to touch the
-      HTML/CSS below unless you want to change the look.
-   =================================================================== */
 
 :root{
   --paper:#EEF1F4;
@@ -95,7 +87,7 @@ nav.nav-links a:hover{color:var(--ink); border-color:var(--amber);}
 
 /* ---------- hero ---------- */
 .hero{padding:88px 0 64px; border-bottom:1px solid var(--rule);}
-.hero-inner{max-width:640px;}
+.hero-inner{max-width:680px;}
 .eyebrow{
   font-family:var(--font-mono); font-size:13px; color:var(--teal-ink);
   background:#DCEFE6; display:inline-block; padding:4px 10px; border-radius:5px;
@@ -108,7 +100,7 @@ h1.name{
 p.role{
   font-size:19px; color:var(--ink-soft); margin:0 0 22px; font-weight:500;
 }
-p.tagline{font-size:16.5px; color:var(--ink-soft); max-width:46ch; margin:0 0 30px;}
+p.tagline{font-size:16.5px; color:var(--ink-soft); max-width:52ch; margin:0 0 30px;}
 .cta-row{display:flex; gap:12px; flex-wrap:wrap;}
 .btn{
   font-family:var(--font-body); font-weight:600; font-size:14.5px;
@@ -134,18 +126,18 @@ h2{font-family:var(--font-display); font-size:clamp(26px,3vw,32px); font-weight:
 .about-body{max-width:66ch; font-size:16.5px; color:var(--ink-soft);}
 .about-body p{margin:0 0 16px;}
 .about-facts{
-  margin-top:26px; display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  margin-top:26px; display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
   gap:16px;
 }
 .fact{border-left:2px solid var(--amber); padding-left:12px;}
 .fact .k{font-family:var(--font-mono); font-size:11.5px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.05em;}
 .fact .v{font-size:15px; font-weight:500; margin-top:2px;}
 
-/* ---------- skills (tqdm style bars) ---------- */
-.skills-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:36px;}
+/* ---------- skills ---------- */
+.skills-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:32px;}
 .skill-group h3{
   font-family:var(--font-mono); font-size:13px; color:var(--ink-faint);
-  text-transform:uppercase; letter-spacing:0.06em; margin:0 0 16px; font-weight:600;
+  text-transform:uppercase; letter-spacing:0.06em; margin:0 0 14px; font-weight:600;
 }
 .skill-tags{display:flex; flex-wrap:wrap; gap:8px;}
 .skill-tag{
@@ -154,8 +146,11 @@ h2{font-family:var(--font-display); font-size:clamp(26px,3vw,32px); font-weight:
   padding:6px 12px; font-weight:500;
 }
 
-/* ---------- projects (model cards) ---------- */
-.projects-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px;}
+/* ---------- projects (balanced 2x2 grid on desktop) ---------- */
+.projects-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:22px;}
+@media (max-width:740px){
+  .projects-grid{grid-template-columns:1fr;}
+}
 .model-card{
   background:var(--paper-raised); border:1px solid var(--rule); border-radius:12px;
   padding:22px 22px 20px; display:flex; flex-direction:column;
@@ -178,9 +173,9 @@ h2{font-family:var(--font-display); font-size:clamp(26px,3vw,32px); font-weight:
 .model-links{display:flex; gap:14px; margin-top:auto; padding-top:14px; border-top:1px solid var(--rule);}
 .model-links a{font-size:13px; font-weight:600; text-decoration:none; color:var(--ink);}
 .model-links a:hover{color:var(--amber-ink);}
-.model-links a::after{content:" →"; }
+.model-links a::after{content:" →";}
 
-/* ---------- experience timeline ---------- */
+/* ---------- education timeline ---------- */
 .timeline{border-left:2px solid var(--rule); margin-left:6px; padding-left:28px;}
 .tl-item{position:relative; padding-bottom:36px;}
 .tl-item:last-child{padding-bottom:0;}
@@ -196,13 +191,18 @@ h2{font-family:var(--font-display); font-size:clamp(26px,3vw,32px); font-weight:
 .tl-points li{margin-bottom:4px;}
 
 /* ---------- certifications ---------- */
-.cert-list{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px;}
+.cert-list{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px;}
 .cert-item{
   background:var(--paper-raised); border:1px solid var(--rule); border-radius:10px;
-  padding:14px 16px; display:flex; justify-content:space-between; align-items:center; gap:10px;
+  padding:14px 16px; display:flex; justify-content:space-between; align-items:flex-start; gap:12px;
 }
 .cert-item .name{font-weight:600; font-size:14.5px;}
-.cert-item .issuer{font-size:12.5px; color:var(--ink-soft);}
+.cert-item .issuer{font-size:12.5px; color:var(--ink-soft); margin-top:2px;}
+.cert-item .verify{
+  display:inline-block; font-family:var(--font-mono); font-size:11.5px;
+  color:var(--teal-ink); text-decoration:none; margin-top:6px;
+}
+.cert-item .verify:hover{text-decoration:underline;}
 .cert-item .year{font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); flex-shrink:0;}
 
 /* ---------- contact ---------- */
@@ -211,7 +211,7 @@ h2{font-family:var(--font-display); font-size:clamp(26px,3vw,32px); font-weight:
   padding:52px 40px; text-align:center;
 }
 .contact-wrap h2{color:#fff;}
-.contact-wrap .section-sub{color:#AEB9C7; margin:0 auto 28px; }
+.contact-wrap .section-sub{color:#AEB9C7; margin:0 auto 28px;}
 .contact-links{display:flex; justify-content:center; gap:14px; flex-wrap:wrap;}
 .contact-links a{
   font-family:var(--font-mono); font-size:13.5px; text-decoration:none; color:var(--paper);
@@ -245,7 +245,7 @@ footer p{font-size:12.5px; color:var(--ink-faint); margin:0; font-family:var(--f
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a href="#experience">Education</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -255,13 +255,13 @@ footer p{font-size:12.5px; color:var(--ink-faint); margin:0; font-family:var(--f
   <div id="top"></div>
   <section class="hero">
     <div class="wrap hero-inner">
-      <span class="eyebrow" id="hero-eyebrow">status: learning in public</span>
-      <h1 class="name" id="hero-name">Your Name</h1>
-      <p class="role" id="hero-role">Aspiring AI / ML Engineer</p>
+      <span class="eyebrow" id="hero-eyebrow">status: B.Tech AI & ML '27</span>
+      <h1 class="name" id="hero-name">Beeraka Yodha Praveen</h1>
+      <p class="role" id="hero-role">AI / ML Engineer · Deep Learning · MLOps</p>
       <p class="tagline" id="hero-tagline">Tagline goes here.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#projects">View projects</a>
-        <a class="btn btn-ghost" id="hero-resume" href="#" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn btn-ghost" id="hero-resume" href="Yodha_Praveen_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
         <a class="btn btn-ghost" href="#contact">Get in touch</a>
       </div>
     </div>
@@ -283,7 +283,7 @@ footer p{font-size:12.5px; color:var(--ink-faint); margin:0; font-family:var(--f
       <div class="section-head">
         <span class="section-num">02 — skills</span>
         <h2>What I work with</h2>
-        <p class="section-sub">Core technologies, frameworks, and tools I use to build data-driven solutions.</p>
+        <p class="section-sub">Core technologies, frameworks, and tools I use to build and deploy AI/ML systems.</p>
       </div>
       <div class="skills-grid" id="skills-grid"></div>
     </div>
@@ -294,13 +294,13 @@ footer p{font-size:12.5px; color:var(--ink-faint); margin:0; font-family:var(--f
       <div class="section-head">
         <span class="section-num">03 — projects</span>
         <h2>Selected projects</h2>
-        <p class="section-sub">A few things I've built, documented the way I'd document a model.</p>
+        <p class="section-sub">End-to-end builds documented the way I'd document a production model.</p>
       </div>
       <div class="projects-grid" id="projects-grid"></div>
     </div>
   </section>
 
-  <section id="experience" class="alt">
+  <section id="education" class="alt">
     <div class="wrap">
       <div class="section-head">
         <span class="section-num">04 — education</span>
@@ -336,113 +336,121 @@ footer p{font-size:12.5px; color:var(--ink-faint); margin:0; font-family:var(--f
 </footer>
 
 <script>
-/* ===================================================================
-   2. EDIT EVERYTHING BELOW. This is the only place you should need
-      to make changes. Replace the placeholder values with your own.
-      - Text fields: just replace the string.
-      - Arrays (skills, projects, experience, epochs): copy an existing
-        {...} entry, edit it, keep the commas between entries.
-      - Leave a field as "" (empty string) to hide it, e.g. demo: ""
-        will hide the "Demo" link on a project card if you don't have one.
-   =================================================================== */
-
 const CONFIG = {
   name: "Beeraka Yodha Praveen",
-  role: "Aspiring AI / ML Engineer",
-  tagline: "I build machine learning projects end-to-end—from data processing and predictive modeling to deploying interactive web applications and containerized APIs.",
-  eyebrow: "status: 4th-year student, open to internships",
-  resumeUrl: "yodha_praveen_resume.pdf", // put a resume.pdf file next to this index.html, or paste a Google Drive/Docs link
+  role: "AI / ML Engineer · Deep Learning · MLOps",
+  tagline: "Final-year B.Tech CSE (AI & ML) student building and deploying end-to-end Deep Learning, Computer Vision, and LLM-powered systems — from model evaluation to containerized APIs on AWS EC2, Hugging Face Spaces, and Render.",
+  eyebrow: "status: B.Tech AI & ML '27 · open to internships & entry-level roles",
+  resumeUrl: "Yodha_Praveen_Resume.pdf",
 
   about: [
-    "I am a 4th-year B.Tech student with a strong focus on Machine Learning and Artificial Intelligence. I am passionate about transforming raw data into actionable insights and building practical predictive models.",
-    "I don't just study algorithms; I apply them. I have developed and deployed end-to-end ML web applications and RESTful APIs, and I am actively seeking an internship where I can contribute to a data-driven team."
+    "I am a final-year B.Tech CSE (AI & ML) student based in Chennai, India, focused on taking Machine Learning, Deep Learning, Computer Vision, and LLM-powered systems from experimentation to reliable deployment.",
+    "Across recent builds, I have engineered multi-stage Document AI pipelines served with ONNX Runtime and FastAPI, deployed a full-stack Gemini-powered career platform on AWS EC2 with Docker Compose and GitHub Actions, and collaborated on real-time multi-face attendance tracking."
   ],
   facts: [
     { k: "Based in", v: "Chennai, India" },
-    { k: "Focus", v: "Predictive Modeling & MLOps" },
-    { k: "Looking for", v: "Entry-level / Machine Learning Internships" },
+    { k: "Focus", v: "Deep Learning, CV, LLMs & MLOps" },
+    { k: "Looking for", v: "AI/ML Internships & Entry-Level Roles" },
     { k: "Availability", v: "Immediate" }
   ],
 
-  // Just list the names you want to show under each group — no ratings needed.
   skills: {
-    "Languages": ["Python", "SQL", "C++"],
-    "ML / Data": ["Scikit-learn", "Pandas", "NumPy", "Predictive Modeling"],
-    "AI Concepts": ["Supervised/Unsupervised Learning", "Agentic Workflows"],
-    "Deployment & MLOps": ["Streamlit", "FastAPI", "Docker", "REST APIs", "Render"],
-    "Tools": ["Git", "Linux / bash"]
+    "Languages": ["Python", "SQL", "C++", "TypeScript"],
+    "ML & Deep Learning": ["TensorFlow", "Keras", "Scikit-learn", "Pandas", "NumPy", "Predictive Modeling"],
+    "AI Domains": ["Deep Learning (CNNs, Sequence Models)", "Computer Vision", "OCR & NLP", "Supervised / Unsupervised Learning", "Google Gemini API", "Agentic Workflows"],
+    "Backend & Web": ["FastAPI", "Pydantic v2", "SQLAlchemy 2", "Alembic", "REST APIs", "React 19", "Vite", "TanStack Query", "pypdf"],
+    "Deployment & MLOps": ["AWS EC2", "Docker", "Docker Compose", "ONNX Runtime", "Caddy 2", "Nginx", "GitHub Actions", "Gradio", "Streamlit", "Render"],
+    "Tools": ["Git", "uv", "Linux / Bash"]
   },
 
-  // One card per project. task/metric/stack are styled like a "model card".
-  // Leave github or demo as "" to hide that link.
   projects: [
     {
-      title: "Property Rent Prediction",
-      tag: "Regression",
-      description: "Engineered a regression model to predict property rental prices based on market features and deployed it as a live web application.",
-      task: "Multiple Linear Regression",
-      metric: "R2 Score: 0.53 | RMSE: 43,140.97",
-      stack: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
-      github: "https://github.com/yodha-praveen/Property-Rent-Prediction",
-      demo: "https://property-rent-prediction.streamlit.app/"
+      title: "Document AI & Resume–JD Matcher",
+      tag: "Document AI & DL",
+      description: "Multi-stage Document AI pipeline combining U-Net, YOLOv8n, CRNN+CTC OCR, BiLSTM NER, and a Siamese triplet-loss network. Backed by numerical gradient checks, automated tests, and ONNX Runtime serving on Hugging Face Spaces.",
+      task: "OCR, Layout Parsing, NER & Matching",
+      metric: "0.710 IoU · 1.000 mAP@50 · 17.58% CER",
+      stack: ["Python", "ONNX Runtime", "FastAPI", "Docker", "Gradio"],
+      github: "https://github.com/yodha-praveen/document-reader",
+      demo: "https://praveenyodha-document-reader.hf.space"
     },
     {
-      title: "Heart Disease Predictor",
-      tag: "Classification",
-      description: "Built a supervised classification model to assess the risk of cardiovascular disease using patient health metrics, accessible via an interactive UI.",
-      task: "Random Forest Classification",
-      metric: "F1-Score: 0.8772 | ROC-AUC: 0.9491",
-      stack: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
-      github: "https://github.com/yodha-praveen/Heart-Disease-Prediction",
-      demo: "https://cvd-heart-disease-prediction.streamlit.app/"
+      title: "KinetRole",
+      tag: "Full-Stack AI & MLOps",
+      description: "Full-stack AI career intelligence platform (backend, frontend, browser extension) integrating Google Gemini API and pypdf for AI Scout shortlisting, ghost-job defense, and 1-click ATS tailoring — syncing jobs across 8 ATS/job boards.",
+      task: "LLM Agents, Typed APIs & Cloud Deploy",
+      metric: "8 Job Sources · AWS EC2 · CI/CD",
+      stack: ["FastAPI", "React 19", "TypeScript", "Gemini API", "Docker Compose", "AWS EC2"],
+      github: "https://github.com/yodha-praveen/project-atlas",
+      demo: "https://kinetrole.duckdns.org"
+    },
+    {
+      title: "FaceTrackAttend",
+      tag: "Computer Vision",
+      description: "Real-time multi-face classroom attendance system built in a team of 4 using SCRFD detection, ArcFace recognition, and multi-face IoU tracking. Owned evaluation metrics benchmarking and Streamlit deployment.",
+      task: "Multi-Face Detection, Recognition & Tracking",
+      metric: "Eval Metrics & Streamlit Deploy (Team of 4)",
+      stack: ["Python", "MediaPipe", "InsightFace", "ArcFace", "Streamlit"],
+      github: "https://github.com/yodha-praveen/FaceTrackAttend",
+      demo: ""
     },
     {
       title: "Customer Churn Prediction API",
-      tag: "mlops & classification",
-      description: "Developed a production-ready Random Forest classification model to predict telecom customer churn. Built a RESTful API and containerized the application for deployment.",
-      task: "Customer Churn Classification",
-      metric: "F1-Score: 0.6179 | ROC-AUC: 0.8421",
-      stack: ["Python", "Scikit-learn", "FastAPI", "Docker"],
+      tag: "MLOps & Classification",
+      description: "End-to-end Random Forest classification model for telecom customer churn, wrapped in a FastAPI REST service, containerized with Docker, and deployed on Render.",
+      task: "Binary Classification & REST API",
+      metric: "ROC-AUC: 0.8421 · F1: 0.6179",
+      stack: ["Python", "Scikit-learn", "FastAPI", "Docker", "Render"],
       github: "https://github.com/yodha-praveen/Customer-Churn-Prediction",
-      demo: "https://customer-churn-prediction-bpvr.onrender.com"
+      demo: "https://customer-churn-prediction-bpvr.onrender.com/"
     }
   ],
 
-  // No work experience needed here — just your education. If you later
-  // add an internship, copy the same {...} shape as a new entry above it.
   experience: [
     {
-      title: "B.Tech, Computer Science",
-      org: "Bharath Institute of Higher Education and Research",
-      period: "2023 — Present",
+      title: "B.Tech, Computer Science & Engineering (AI & ML)",
+      org: "Bharath Institute of Higher Education and Research — in association with IOA UK",
+      period: "2023 — 2027",
       points: [
-        "Focus on Artificial Intelligence, Machine Learning, and Data Analytics.",
-        "Actively developing independent predictive modeling web applications and APIs.",
-        "CGPA - 7.96"
+        "Focus: Artificial Intelligence, Machine Learning, Deep Learning, and Data Analytics.",
+        "CGPA: 7.96 / 10",
+        "AI-ML Virtual Internship — AICTE / EduSkills (Google India Edu Program), 2025.",
+        "Codebenders ACE Builders Hackathon — Built devcash-backoffice for Small Business Operations, Nov 2026."
       ]
     }
   ],
 
   certifications: [
-    { name: "Generative AI & Agents Track (AI Foundations, Applied AI, Agents & Workflows)", issuer: "OpenAI Academy", year: "2026" },
-    { name: "Machine Learning with AI (84%)", issuer: "Internshala & IITM Pravartak", year: "2026" },
-    { name: "100 Days of Code: Complete Python Pro", issuer: "Udemy", year: "2026" }
+    {
+      name: "Deep Learning Specialization (5 Courses: NNs, Tuning, CNNs, Sequence Models)",
+      issuer: "DeepLearning.AI (Andrew Ng)",
+      year: "Dec 2026",
+      url: "https://www.deeplearning.ai/certificates/493c239c-2865-47f3-b6b6-7754769a3c8c"
+    },
+    {
+      name: "Generative AI & Agents Track (AI Foundations, Applied AI, Agents & Workflows)",
+      issuer: "OpenAI Academy",
+      year: "Jul 2026",
+      url: ""
+    },
+    {
+      name: "Machine Learning with AI (84%)",
+      issuer: "Internshala & IITM Pravartak",
+      year: "Jun 2026",
+      url: ""
+    }
   ],
 
-  contactSub: "Open to Machine Learning internships — reach out any way that's easiest.",
+  contactSub: "Open to AI/ML internships and entry-level AI/ML Engineer roles — reach out any way that's easiest.",
   links: {
     email: "praveenyodha@gmail.com",
     github: "https://github.com/yodha-praveen",
     linkedin: "https://www.linkedin.com/in/yodhapraveen/",
-    kaggle: "" // leave empty string to hide any link you don't use
+    kaggle: ""
   }
 };
 
-/* ===================================================================
-   3. RENDER LOGIC — you shouldn't need to edit anything past this
-      point. This reads CONFIG above and builds the page.
-   =================================================================== */
-
+/* ---------- render logic ---------- */
 document.title = CONFIG.name + " — AI/ML Engineer Portfolio";
 document.getElementById("nav-name").textContent = CONFIG.name.toLowerCase().replace(/\s+/g, "-");
 document.getElementById("hero-eyebrow").textContent = CONFIG.eyebrow;
@@ -453,7 +461,6 @@ document.getElementById("hero-resume").href = CONFIG.resumeUrl;
 document.getElementById("footer-text").textContent = "© " + new Date().getFullYear() + " " + CONFIG.name + " — built with plain HTML, CSS and JS.";
 document.getElementById("contact-sub").textContent = CONFIG.contactSub;
 
-// About
 const aboutBody = document.getElementById("about-body");
 CONFIG.about.forEach(p => {
   const el = document.createElement("p");
@@ -470,7 +477,6 @@ CONFIG.facts.forEach(f => {
   aboutFacts.appendChild(el);
 });
 
-// Skills (simple tag pills)
 const skillsGrid = document.getElementById("skills-grid");
 Object.entries(CONFIG.skills).forEach(([group, items]) => {
   const groupEl = document.createElement("div");
@@ -490,7 +496,6 @@ Object.entries(CONFIG.skills).forEach(([group, items]) => {
   skillsGrid.appendChild(groupEl);
 });
 
-// Projects (model cards)
 const projectsGrid = document.getElementById("projects-grid");
 CONFIG.projects.forEach(p => {
   const card = document.createElement("article");
@@ -524,7 +529,6 @@ CONFIG.projects.forEach(p => {
   projectsGrid.appendChild(card);
 });
 
-// Experience timeline
 const timeline = document.getElementById("timeline");
 CONFIG.experience.forEach(e => {
   const item = document.createElement("div");
@@ -546,12 +550,12 @@ CONFIG.experience.forEach(e => {
   timeline.appendChild(item);
 });
 
-// Certifications
 const certList = document.getElementById("cert-list");
 CONFIG.certifications.forEach(c => {
   const item = document.createElement("div");
   item.className = "cert-item";
-  item.innerHTML = `<div><div class="name"></div><div class="issuer"></div></div><div class="year"></div>`;
+  const verifyHtml = c.url ? `<a class="verify" href="${c.url}" target="_blank" rel="noopener">Verify credential →</a>` : "";
+  item.innerHTML = `<div><div class="name"></div><div class="issuer"></div>${verifyHtml}</div><div class="year"></div>`;
   item.querySelector(".name").textContent = c.name;
   item.querySelector(".issuer").textContent = c.issuer;
   item.querySelector(".year").textContent = c.year;
@@ -561,7 +565,6 @@ if (CONFIG.certifications.length === 0) {
   document.getElementById("certifications").style.display = "none";
 }
 
-// Contact links
 const contactLinks = document.getElementById("contact-links");
 const linkDefs = [
   { key: "email", label: "Email", href: v => "mailto:" + v },
