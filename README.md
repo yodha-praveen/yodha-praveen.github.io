@@ -1,23 +1,24 @@
-# Beeraka Yodha Praveen — Portfolio 🚀
+# Beeraka Yodha Praveen — Portfolio
 
-Welcome to the repository for my personal portfolio website! 
+Personal portfolio website showcasing my Machine Learning, Deep Learning, Computer Vision, LLM, and MLOps projects.
 
-### 🌐 Live Website
-**👉 [Click here to view my live portfolio](https://yodha-praveen.github.io)**
-
-### 👨‍💻 About
-I am a 4th-year B.Tech Computer Science student specializing in Artificial Intelligence, Machine Learning, and MLOps. This repository hosts the source code for my personal website, where I showcase my end-to-end predictive modeling projects, containerized APIs, and professional experience.
-
-### 🛠️ Tech Stack
-This portfolio was built to be lightweight, fast, and responsive without relying on heavy frameworks:
-* **HTML5**
-* **CSS3** (Custom styling and responsive grid layouts)
-* **Vanilla JavaScript**
-
-### 📫 Let's Connect
-I am currently open to Machine Learning and AI internships. If you are building data-driven solutions and looking for a dedicated intern, let's connect!
-* **LinkedIn:** [https://www.linkedin.com/in/yodhapraveen/]
-* **Email:** [praveenyodha@gmail.com]
+🔗 **Live Site:** https://yodha-praveen.github.io/  
+📄 **Resume:** [Yodha_Praveen_Resume.pdf](https://yodha-praveen.github.io/Yodha_Praveen_Resume.pdf)
 
 ---
-*Built with plain HTML, CSS, and JS.*
+
+### Featured Projects
+- **[Document AI & Resume–JD Matcher](https://github.com/yodha-praveen/document-reader)** — U-Net, YOLOv8n, CRNN+CTC OCR, BiLSTM NER & Siamese triplet-loss served via FastAPI, ONNX Runtime, Docker & Gradio ([Live Demo](https://praveenyodha-document-reader.hf.space))
+- **[KinetRole (`project-atlas`)](https://github.com/yodha-praveen/project-atlas)** — Full-stack AI career intelligence platform built with FastAPI, React 19, TypeScript & Gemini API, deployed on AWS EC2 with Docker Compose, Caddy 2 & GitHub Actions ([Live Demo](https://kinetrole.duckdns.org))
+- **[FaceTrackAttend](https://github.com/yodha-praveen/FaceTrackAttend)** — Real-time multi-face classroom attendance system (SCRFD + ArcFace + IoU tracking); owned evaluation metrics & Streamlit deployment
+- **[Customer Churn Prediction API](https://github.com/yodha-praveen/Customer-Churn-Prediction)** — Dockerized FastAPI service on Render (`ROC-AUC: 0.8421` · `F1: 0.6179`) ([Live Demo](https://customer-churn-prediction-bpvr.onrender.com/))
+
+---
+
+### Built With
+Plain **HTML**, **CSS**, and **JavaScript** (single-file `CONFIG`-driven architecture), hosted on **GitHub Pages**.
+
+### Connect
+- **GitHub:** https://github.com/yodha-praveen
+- **LinkedIn:** https://www.linkedin.com/in/yodhapraveen/
+- **Email:** praveenyodha@gmail.com
